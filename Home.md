@@ -4,6 +4,9 @@ Der Extended Trading Expert Advisor ist eine Entwicklung für den MetaTrader und
 
 ## Trading System Komponenten
 
+**Data Perperation**
+* Verwendet verschiedene Indikatoren und bereitet diese zur Nutzung für das Signal System auf.
+
 **SignalSystem** 
 * Anwendung von Indikatoren (Support Resistance Erkennung, Key Levels, Fibo)
 * Erkennt ChartPattern Events basierend auf der Chart Pattern Query Language
