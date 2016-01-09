@@ -2,13 +2,12 @@
 
 Der Extended Trading Expert Advisor ist eine Entwicklung für den MetaTrader und umfasst die komplette Entwicklung rund um ein vollständiges Trading System. Dazu gehört sowohl die Erkennung von Chart Patterns als auch der Abwicklung der Trade Position. 
 
-## Trading System (Expert Advisor)
-Komponenten:
+## Trading System Komponenten
 
-SignalSystem 
+**SignalSystem** 
 * Erkennt ChartPattern Events basierend auf der Chart Pattern Query Language
               
-
+**PositionSystem**
 * Öffnet, managed und schließt Position
 * Setzen von Stop Loss und Take Profit
 * Kalkulation der Lot size
