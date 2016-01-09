@@ -7,7 +7,7 @@ Komponenten:
 
 **SignalSystem:** Erkennt ChartPattern Events basierend auf der Chart Pattern Query Language
               
-**PositionSystem :** Öffnet, managed und schließt Position
+**PositionSystem :** Öffnet, managed und schließt Position</br>
                  Setzen von Stop Loss und Take Profit
                  Kalkulation der Lot size
 
