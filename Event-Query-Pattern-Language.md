@@ -1,4 +1,0 @@
-### Event Query Pattern Language
-
-
-
